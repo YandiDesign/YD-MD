@@ -9,14 +9,14 @@
 <p align="center">A native, offline Markdown reader for macOS.<br>Open a file and it arrives as a finished document.</p>
 
 <p align="center">
-  <a href="https://github.com/YandiDesign/YD-MD/releases/latest/download/YD-MD-1.0.dmg">Download for macOS</a>
+  <a href="https://github.com/YandiDesign/YD-MD/releases/download/v1.1/YD-MD-1.1.dmg">Download for macOS</a>
   &middot;
   <a href="https://yd-md.pages.dev">Website</a>
   &middot;
   <a href="https://github.com/YandiDesign/YD-MD/releases">Releases</a>
 </p>
 
-<p align="center">Version 1.0 &middot; 4.0 MB &middot; macOS 13 or later</p>
+<p align="center">Version 1.1 &middot; 5.3 MB &middot; macOS 13 or later</p>
 
 <p align="center"><a href="#english">English</a> | <a href="#bahasa-indonesia">Bahasa Indonesia</a></p>
 
@@ -33,6 +33,13 @@ YD MD is a document reader for Markdown files on macOS. It treats a Markdown fil
 Every renderer is inside the app. YD MD makes no network request of its own, needs no account, and keeps no telemetry. It opens local files, renders them offline, and stays out of the way.
 
 ### Features
+
+#### New in 1.1
+
+- Edit Markdown alongside a live preview with synchronized scrolling.
+- Recover drafts, enable automatic saving and compare changes on disk.
+- Search a folder, follow WikiLinks and backlinks, and bookmark sections.
+- Export multiple open documents to HTML in one step.
 
 #### Complete Markdown rendering
 
@@ -78,7 +85,7 @@ Every renderer is inside the app. YD MD makes no network request of its own, nee
 #### Private and safe by design
 
 - The app runs sandboxed with the hardened runtime.
-- Documents open read only.
+- Editing keeps a local recovery copy. Automatic saving is optional.
 - Raw HTML is sanitized. Scripts, event handlers and javascript URLs are blocked.
 - One setting can block every remote image, so not a single byte leaves the Mac.
 - No telemetry, no analytics, no account and no background network calls.
@@ -109,30 +116,30 @@ Every renderer is inside the app. YD MD makes no network request of its own, nee
 ### Requirements
 
 - macOS 13 Ventura or later.
-- The 1.0 build is Intel, x86_64. On Apple silicon it runs with Rosetta 2.
+- Version 1.1 runs natively on Intel and Apple silicon.
 - No internet connection is needed after the download.
 
 ### Install
 
-1. Download `YD-MD-1.0.dmg` from the [latest release](https://github.com/YandiDesign/YD-MD/releases/latest).
+1. Download [YD-MD-1.1.dmg](https://github.com/YandiDesign/YD-MD/releases/download/v1.1/YD-MD-1.1.dmg).
 2. Open the disk image and drag **YD MD** to the Applications folder.
 3. Open YD MD from Applications.
-4. On first launch macOS may warn about an unidentified developer. The 1.0 build is signed ad hoc and is not notarized. Right click the app, choose **Open**, then choose **Open** again. macOS remembers the choice.
+4. Version 1.1 is signed ad hoc and has not been notarized by Apple. macOS may show a warning on first launch.
 
 To make YD MD the default Markdown app, select a `.md` file in Finder, choose **Get Info**, then **Open with** and **Change All**.
 
 ### Verify the download
 
-SHA-256 for `YD-MD-1.0.dmg`:
+SHA-256 for `YD-MD-1.1.dmg`
 
 ```
-d69d65d198210f7c0d40a0866183e90d8ef6d23d6fb12e9babe5e1f78a0df9c6
+6b9596e69e9794ee4a8b95dc31ddffeb8a71e88dd009b795b87505591b4433aa
 ```
 
 Check it in Terminal with:
 
 ```bash
-shasum -a 256 ~/Downloads/YD-MD-1.0.dmg
+shasum -a 256 ~/Downloads/YD-MD-1.1.dmg
 ```
 
 ### Project
@@ -153,6 +160,13 @@ YD MD adalah pembaca dokumen Markdown untuk macOS. File Markdown diperlakukan se
 Semua renderer berada di dalam aplikasi. YD MD tidak membuat permintaan jaringan sendiri, tidak memerlukan akun dan tidak mengirim telemetri. Aplikasi membuka file lokal, merendernya secara offline, lalu diam.
 
 ### Fitur
+
+#### Baru di versi 1.1
+
+- Edit Markdown berdampingan dengan pratinjau langsung yang ikut bergulir.
+- Pulihkan draf, aktifkan penyimpanan otomatis, dan bandingkan perubahan di disk.
+- Cari di dalam folder, ikuti WikiLinks dan tautan balik, serta tandai bagian dokumen.
+- Ekspor beberapa dokumen terbuka ke HTML sekaligus.
 
 #### Rendering Markdown lengkap
 
@@ -198,7 +212,7 @@ Semua renderer berada di dalam aplikasi. YD MD tidak membuat permintaan jaringan
 #### Privat dan aman sejak awal
 
 - Aplikasi berjalan di dalam sandbox dengan hardened runtime.
-- Dokumen dibuka read only.
+- Saat mengedit, aplikasi menyimpan salinan pemulihan lokal. Penyimpanan otomatis bersifat opsional.
 - Raw HTML disanitasi. Script, event handler dan URL javascript diblokir.
 - Satu pengaturan dapat memblokir semua gambar online, sehingga tidak ada satu byte pun yang keluar dari Mac.
 - Tanpa telemetri, tanpa analytics, tanpa akun dan tanpa panggilan jaringan di latar belakang.
@@ -229,30 +243,30 @@ Semua renderer berada di dalam aplikasi. YD MD tidak membuat permintaan jaringan
 ### Kebutuhan sistem
 
 - macOS 13 Ventura atau lebih baru.
-- Build 1.0 adalah Intel, x86_64. Di Apple silicon berjalan lewat Rosetta 2.
+- Versi 1.1 berjalan secara native di Mac Intel dan Apple silicon.
 - Setelah unduhan, aplikasi tidak memerlukan koneksi internet.
 
 ### Cara memasang
 
-1. Unduh `YD-MD-1.0.dmg` dari [rilis terbaru](https://github.com/YandiDesign/YD-MD/releases/latest).
+1. Unduh [YD-MD-1.1.dmg](https://github.com/YandiDesign/YD-MD/releases/download/v1.1/YD-MD-1.1.dmg).
 2. Buka disk image lalu seret **YD MD** ke folder Applications.
 3. Buka YD MD dari Applications.
-4. Pada peluncuran pertama macOS mungkin menampilkan peringatan unidentified developer. Build 1.0 ditandatangani ad hoc dan belum dinotarisasi. Klik kanan aplikasi, pilih **Open**, lalu pilih **Open** lagi. macOS akan mengingat pilihan tersebut.
+4. Versi 1.1 ditandatangani secara ad hoc dan belum dinotarisasi oleh Apple. macOS mungkin menampilkan peringatan saat aplikasi pertama kali dibuka.
 
 Untuk menjadikan YD MD aplikasi Markdown default, pilih file `.md` di Finder, buka **Get Info**, lalu **Open with** dan **Change All**.
 
 ### Verifikasi unduhan
 
-SHA-256 untuk `YD-MD-1.0.dmg`:
+SHA-256 untuk `YD-MD-1.1.dmg`
 
 ```
-d69d65d198210f7c0d40a0866183e90d8ef6d23d6fb12e9babe5e1f78a0df9c6
+6b9596e69e9794ee4a8b95dc31ddffeb8a71e88dd009b795b87505591b4433aa
 ```
 
 Periksa di Terminal dengan:
 
 ```bash
-shasum -a 256 ~/Downloads/YD-MD-1.0.dmg
+shasum -a 256 ~/Downloads/YD-MD-1.1.dmg
 ```
 
 ### Proyek
